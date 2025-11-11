@@ -1,0 +1,9 @@
+{
+  "grid": { "unit": 4 },
+  "touch": { "minTapSize": 44 },
+  "text": { "titleMaxChars": 60, "bodyMaxLineLen": 72 },
+  "copy": { "tone": "warm, succinct, jargon-free" },
+  "a11y": { "minContrast": 4.5, "requireLandmarks": true, "focusVisible": true },
+  "motion": { "maxDurationMs": 180, "noLayoutOnHover": true },
+  "perf": { "lcpMs": 2500, "cls": 0.1, "tbtMs": 200 }
+}

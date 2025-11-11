@@ -1,0 +1,2465 @@
+{
+  "kpis": [
+    {
+      "id": "utilization",
+      "label": "Utilization",
+      "value": "81%",
+      "delta": {
+        "value": "+1.9%",
+        "tone": "positive"
+      }
+    },
+    {
+      "id": "activeFleet",
+      "label": "Active vehicles",
+      "value": "87",
+      "delta": {
+        "value": "-4 idle",
+        "tone": "negative"
+      }
+    },
+    {
+      "id": "maintenanceDue",
+      "label": "Maintenance due",
+      "value": "10",
+      "delta": {
+        "value": "-1 overdue",
+        "tone": "negative"
+      }
+    },
+    {
+      "id": "fuelCost",
+      "label": "Fuel cost (30d)",
+      "value": "R$394K",
+      "delta": {
+        "value": "+1.8%",
+        "tone": "positive"
+      }
+    }
+  ],
+  "alerts": [],
+  "activities": [
+    {
+      "id": "bus-001",
+      "vehicle": "Manaus 001",
+      "driver": "U. Barbosa",
+      "route": "Novo Aleixo → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-002",
+      "vehicle": "Manaus 002",
+      "driver": "E. Silva",
+      "route": "Colônia Antônio Aleixo Express",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-003",
+      "vehicle": "Manaus 003",
+      "driver": "E. Silva",
+      "route": "Alfredo Nascimento → Centro",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-004",
+      "vehicle": "Manaus 004",
+      "driver": "E. Brito",
+      "route": "Redenção → Centro",
+      "status": "Delayed",
+      "eta": "08:36 (+4m)"
+    },
+    {
+      "id": "bus-005",
+      "vehicle": "Manaus 005",
+      "driver": "Z. Santos",
+      "route": "Cidade Nova Circular",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-006",
+      "vehicle": "Manaus 006",
+      "driver": "X. Gomes",
+      "route": "Terminal 1 → Educandos",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-007",
+      "vehicle": "Manaus 007",
+      "driver": "J. Matos",
+      "route": "Coroado → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-008",
+      "vehicle": "Manaus 008",
+      "driver": "L. Albuquerque",
+      "route": "Nova Esperança Loop",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-009",
+      "vehicle": "Manaus 009",
+      "driver": "B. Pimentel",
+      "route": "Petrobras → Aleixo",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-010",
+      "vehicle": "Manaus 010",
+      "driver": "F. Fernandes",
+      "route": "Centro → Distrito Industrial Express",
+      "status": "On Route",
+      "eta": "08:52"
+    },
+    {
+      "id": "bus-011",
+      "vehicle": "Manaus 011",
+      "driver": "Q. Barros",
+      "route": "Cidade Nova Circular",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-012",
+      "vehicle": "Manaus 012",
+      "driver": "J. Nascimento",
+      "route": "Distrito Industrial → Centro",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-013",
+      "vehicle": "Manaus 013",
+      "driver": "G. Barros",
+      "route": "Chapada Shuttle",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-014",
+      "vehicle": "Manaus 014",
+      "driver": "V. Rocha",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-015",
+      "vehicle": "Manaus 015",
+      "driver": "C. Dutra",
+      "route": "Zona Leste Express",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-016",
+      "vehicle": "Manaus 016",
+      "driver": "N. Souza",
+      "route": "São Jorge Circular",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-017",
+      "vehicle": "Manaus 017",
+      "driver": "H. Monteiro",
+      "route": "Compensa → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-018",
+      "vehicle": "Manaus 018",
+      "driver": "Z. Brito",
+      "route": "Japiim Circular",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-019",
+      "vehicle": "Manaus 019",
+      "driver": "Z. Menezes",
+      "route": "Alvorada → Centro",
+      "status": "Delayed",
+      "eta": "08:25 (+3m)"
+    },
+    {
+      "id": "bus-020",
+      "vehicle": "Manaus 020",
+      "driver": "U. Leite",
+      "route": "Alvorada → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-021",
+      "vehicle": "Manaus 021",
+      "driver": "R. Melo",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-022",
+      "vehicle": "Manaus 022",
+      "driver": "J. Lima",
+      "route": "Novo Aleixo → Centro",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-023",
+      "vehicle": "Manaus 023",
+      "driver": "Q. Dias",
+      "route": "Distrito Industrial → Centro",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-024",
+      "vehicle": "Manaus 024",
+      "driver": "U. Dutra",
+      "route": "Nova Vitória → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-025",
+      "vehicle": "Manaus 025",
+      "driver": "B. Cardoso",
+      "route": "Redenção → Centro",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-026",
+      "vehicle": "Manaus 026",
+      "driver": "Q. Castro",
+      "route": "Cidade Nova → Cachoeirinha",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-027",
+      "vehicle": "Manaus 027",
+      "driver": "Y. Oliveira",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-028",
+      "vehicle": "Manaus 028",
+      "driver": "K. Teixeira",
+      "route": "Mauazinho → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-029",
+      "vehicle": "Manaus 029",
+      "driver": "J. Barros",
+      "route": "Cidade Nova → Distrito Industrial",
+      "status": "Delayed",
+      "eta": "08:52 (+6m)"
+    },
+    {
+      "id": "bus-030",
+      "vehicle": "Manaus 030",
+      "driver": "L. Nascimento",
+      "route": "Cidade Nova → Vieiralves",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-031",
+      "vehicle": "Manaus 031",
+      "driver": "T. Correia",
+      "route": "Petrobras → Aleixo",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-032",
+      "vehicle": "Manaus 032",
+      "driver": "R. Menezes",
+      "route": "Cidade Nova → Vieiralves",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-033",
+      "vehicle": "Manaus 033",
+      "driver": "A. Souza",
+      "route": "Flores Circular",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-034",
+      "vehicle": "Manaus 034",
+      "driver": "D. Ribeiro",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "08:31"
+    },
+    {
+      "id": "bus-035",
+      "vehicle": "Manaus 035",
+      "driver": "N. Correia",
+      "route": "Dom Pedro → Centro",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-036",
+      "vehicle": "Manaus 036",
+      "driver": "P. Teixeira",
+      "route": "Aleixo → Vieiralves",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-037",
+      "vehicle": "Manaus 037",
+      "driver": "M. Martins",
+      "route": "Cidade Nova Circular",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-038",
+      "vehicle": "Manaus 038",
+      "driver": "X. Monteiro",
+      "route": "Flores Circular",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-039",
+      "vehicle": "Manaus 039",
+      "driver": "S. Rocha",
+      "route": "Nova Esperança Loop",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-040",
+      "vehicle": "Manaus 040",
+      "driver": "P. Lima",
+      "route": "São Francisco → Centro",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-041",
+      "vehicle": "Manaus 041",
+      "driver": "V. Cunha",
+      "route": "Colônia Antônio Aleixo Express",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-042",
+      "vehicle": "Manaus 042",
+      "driver": "N. Melo",
+      "route": "Novo Aleixo → Centro",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-043",
+      "vehicle": "Manaus 043",
+      "driver": "V. Souza",
+      "route": "Cidade Nova → Vieiralves",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-044",
+      "vehicle": "Manaus 044",
+      "driver": "M. Monteiro",
+      "route": "Redenção → Centro",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-045",
+      "vehicle": "Manaus 045",
+      "driver": "X. Martins",
+      "route": "Chapada Shuttle",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-046",
+      "vehicle": "Manaus 046",
+      "driver": "J. Azevedo",
+      "route": "Coroado → Centro",
+      "status": "Delayed",
+      "eta": "08:19 (+9m)"
+    },
+    {
+      "id": "bus-047",
+      "vehicle": "Manaus 047",
+      "driver": "N. Silva",
+      "route": "Nova Esperança Loop",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-048",
+      "vehicle": "Manaus 048",
+      "driver": "I. Pereira",
+      "route": "Colônia Terra Nova → Centro",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-049",
+      "vehicle": "Manaus 049",
+      "driver": "S. Lima",
+      "route": "Redenção → Centro",
+      "status": "On Route",
+      "eta": "08:31"
+    },
+    {
+      "id": "bus-050",
+      "vehicle": "Manaus 050",
+      "driver": "D. Ramos",
+      "route": "Jorge Teixeira → Centro",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-051",
+      "vehicle": "Manaus 051",
+      "driver": "B. Dias",
+      "route": "Cidade de Deus → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-052",
+      "vehicle": "Manaus 052",
+      "driver": "U. Teixeira",
+      "route": "Colônia Antônio Aleixo Express",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-053",
+      "vehicle": "Manaus 053",
+      "driver": "Y. Pereira",
+      "route": "São Raimundo → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-054",
+      "vehicle": "Manaus 054",
+      "driver": "C. Rezende",
+      "route": "Educandos → Praça da Saudade",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-055",
+      "vehicle": "Manaus 055",
+      "driver": "P. Lima",
+      "route": "Compensa Express",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-056",
+      "vehicle": "Manaus 056",
+      "driver": "Q. Melo",
+      "route": "São Lázaro → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-057",
+      "vehicle": "Manaus 057",
+      "driver": "B. Peixoto",
+      "route": "São Lázaro → Centro",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-058",
+      "vehicle": "Manaus 058",
+      "driver": "V. Brito",
+      "route": "Alfredo Nascimento → Centro",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-059",
+      "vehicle": "Manaus 059",
+      "driver": "X. Carvalho",
+      "route": "Compensa → Centro",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-060",
+      "vehicle": "Manaus 060",
+      "driver": "W. Peixoto",
+      "route": "Chapada Shuttle",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-061",
+      "vehicle": "Manaus 061",
+      "driver": "K. Albuquerque",
+      "route": "São José → Centro",
+      "status": "On Route",
+      "eta": "08:31"
+    },
+    {
+      "id": "bus-062",
+      "vehicle": "Manaus 062",
+      "driver": "Y. Azevedo",
+      "route": "Flores Circular",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-063",
+      "vehicle": "Manaus 063",
+      "driver": "G. Pontes",
+      "route": "Flores Circular",
+      "status": "Delayed",
+      "eta": "08:12 (+8m)"
+    },
+    {
+      "id": "bus-064",
+      "vehicle": "Manaus 064",
+      "driver": "T. Barbosa",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-065",
+      "vehicle": "Manaus 065",
+      "driver": "W. Albuquerque",
+      "route": "São Francisco → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-066",
+      "vehicle": "Manaus 066",
+      "driver": "C. Alves",
+      "route": "Coroado → Centro",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-067",
+      "vehicle": "Manaus 067",
+      "driver": "K. Brandão",
+      "route": "Adrianópolis Circular",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-068",
+      "vehicle": "Manaus 068",
+      "driver": "Y. Gonçalves",
+      "route": "Aleixo → Vieiralves",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-069",
+      "vehicle": "Manaus 069",
+      "driver": "K. Cardoso",
+      "route": "Distrito Industrial → Centro",
+      "status": "Delayed",
+      "eta": "08:52 (+8m)"
+    },
+    {
+      "id": "bus-070",
+      "vehicle": "Manaus 070",
+      "driver": "E. Cunha",
+      "route": "Alvorada → Centro",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-071",
+      "vehicle": "Manaus 071",
+      "driver": "F. Paes",
+      "route": "Nova Vitória → Centro",
+      "status": "On Route",
+      "eta": "08:52"
+    },
+    {
+      "id": "bus-072",
+      "vehicle": "Manaus 072",
+      "driver": "O. Costa",
+      "route": "Nova Vitória → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-073",
+      "vehicle": "Manaus 073",
+      "driver": "O. Leite",
+      "route": "Cidade Nova → Vieiralves",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-074",
+      "vehicle": "Manaus 074",
+      "driver": "Q. Peixoto",
+      "route": "Ponta Negra Marina Shuttle",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-075",
+      "vehicle": "Manaus 075",
+      "driver": "B. Peixoto",
+      "route": "Vila da Prata → Centro",
+      "status": "Delayed",
+      "eta": "08:31 (+8m)"
+    },
+    {
+      "id": "bus-076",
+      "vehicle": "Manaus 076",
+      "driver": "R. Alves",
+      "route": "Distrito Industrial II → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-077",
+      "vehicle": "Manaus 077",
+      "driver": "V. Rocha",
+      "route": "Mauazinho → Centro",
+      "status": "On Route",
+      "eta": "09:12"
+    },
+    {
+      "id": "bus-078",
+      "vehicle": "Manaus 078",
+      "driver": "T. Teixeira",
+      "route": "Chapada Shuttle",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-079",
+      "vehicle": "Manaus 079",
+      "driver": "B. Martins",
+      "route": "Nova Vitória → Centro",
+      "status": "Delayed",
+      "eta": "08:19 (+7m)"
+    },
+    {
+      "id": "bus-080",
+      "vehicle": "Manaus 080",
+      "driver": "X. Vasques",
+      "route": "Coroado → Centro",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-081",
+      "vehicle": "Manaus 081",
+      "driver": "H. Barbosa",
+      "route": "Tarumã-Açu → Centro",
+      "status": "On Route",
+      "eta": "08:12"
+    },
+    {
+      "id": "bus-082",
+      "vehicle": "Manaus 082",
+      "driver": "V. Barbosa",
+      "route": "Jorge Teixeira → Centro",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-083",
+      "vehicle": "Manaus 083",
+      "driver": "B. Cunha",
+      "route": "Cidade Nova Circular",
+      "status": "On Route",
+      "eta": "08:19"
+    },
+    {
+      "id": "bus-084",
+      "vehicle": "Manaus 084",
+      "driver": "N. Pontes",
+      "route": "Japiim Circular",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-085",
+      "vehicle": "Manaus 085",
+      "driver": "R. Menezes",
+      "route": "Nova Vitória → Centro",
+      "status": "Idle",
+      "eta": "—"
+    },
+    {
+      "id": "bus-086",
+      "vehicle": "Manaus 086",
+      "driver": "F. Brito",
+      "route": "Cidade Nova → Cachoeirinha",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-087",
+      "vehicle": "Manaus 087",
+      "driver": "Q. Barbosa",
+      "route": "São Jorge Circular",
+      "status": "On Route",
+      "eta": "09:05"
+    },
+    {
+      "id": "bus-088",
+      "vehicle": "Manaus 088",
+      "driver": "B. Martins",
+      "route": "Educandos Circular",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-089",
+      "vehicle": "Manaus 089",
+      "driver": "W. Carvalho",
+      "route": "Ponta Negra Loop",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-090",
+      "vehicle": "Manaus 090",
+      "driver": "J. Rezende",
+      "route": "Vila Buriti → Centro",
+      "status": "On Route",
+      "eta": "08:52"
+    },
+    {
+      "id": "bus-091",
+      "vehicle": "Manaus 091",
+      "driver": "P. Nascimento",
+      "route": "Aleixo → Vieiralves",
+      "status": "On Route",
+      "eta": "08:58"
+    },
+    {
+      "id": "bus-092",
+      "vehicle": "Manaus 092",
+      "driver": "F. Matos",
+      "route": "Japiim Circular",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-093",
+      "vehicle": "Manaus 093",
+      "driver": "F. Ribeiro",
+      "route": "Cidade Nova → Vieiralves",
+      "status": "On Route",
+      "eta": "08:36"
+    },
+    {
+      "id": "bus-094",
+      "vehicle": "Manaus 094",
+      "driver": "Q. Carvalho",
+      "route": "São Jorge Circular",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-095",
+      "vehicle": "Manaus 095",
+      "driver": "I. Alves",
+      "route": "São José → Centro",
+      "status": "Delayed",
+      "eta": "08:36 (+6m)"
+    },
+    {
+      "id": "bus-096",
+      "vehicle": "Manaus 096",
+      "driver": "T. Leite",
+      "route": "Dom Pedro → Centro",
+      "status": "Delayed",
+      "eta": "08:52 (+10m)"
+    },
+    {
+      "id": "bus-097",
+      "vehicle": "Manaus 097",
+      "driver": "Z. Pereira",
+      "route": "Alvorada → Centro",
+      "status": "On Route",
+      "eta": "08:31"
+    },
+    {
+      "id": "bus-098",
+      "vehicle": "Manaus 098",
+      "driver": "C. Carvalho",
+      "route": "Cidade Nova → Cachoeirinha",
+      "status": "On Route",
+      "eta": "08:25"
+    },
+    {
+      "id": "bus-099",
+      "vehicle": "Manaus 099",
+      "driver": "V. Matos",
+      "route": "Compensa Express",
+      "status": "On Route",
+      "eta": "08:43"
+    },
+    {
+      "id": "bus-100",
+      "vehicle": "Manaus 100",
+      "driver": "U. Menezes",
+      "route": "Flores Circular",
+      "status": "On Route",
+      "eta": "08:19"
+    }
+  ],
+  "maintenanceLogs": [
+    {
+      "vehicleId": "bus-001",
+      "tasks": [
+        {
+          "id": "maint-bus-001-1",
+          "type": "Battery Test",
+          "status": "Overdue",
+          "dueDate": "2025-11-17",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-001-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-23",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-002",
+      "tasks": [
+        {
+          "id": "maint-bus-002-1",
+          "type": "Cooling System",
+          "status": "Overdue",
+          "dueDate": "2025-11-07",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-002-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-21",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-003",
+      "tasks": [
+        {
+          "id": "maint-bus-003-1",
+          "type": "Battery Test",
+          "status": "Overdue",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-003-2",
+          "type": "Air Filter",
+          "status": "Completed",
+          "dueDate": "2025-11-24",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-004",
+      "tasks": [
+        {
+          "id": "maint-bus-004-1",
+          "type": "Brake Inspection",
+          "status": "Pending",
+          "dueDate": "2025-11-20",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-005",
+      "tasks": [
+        {
+          "id": "maint-bus-005-1",
+          "type": "Wheel Alignment",
+          "status": "Overdue",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-006",
+      "tasks": [
+        {
+          "id": "maint-bus-006-1",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-006-2",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-007",
+      "tasks": [
+        {
+          "id": "maint-bus-007-1",
+          "type": "Suspension Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-13",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-007-2",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-22",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-008",
+      "tasks": [
+        {
+          "id": "maint-bus-008-1",
+          "type": "Battery Test",
+          "status": "Scheduled",
+          "dueDate": "2025-11-12",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-009",
+      "tasks": [
+        {
+          "id": "maint-bus-009-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-19",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-009-2",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-13",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-010",
+      "tasks": [
+        {
+          "id": "maint-bus-010-1",
+          "type": "Cleaning",
+          "status": "Pending",
+          "dueDate": "2025-11-21",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-010-2",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-10",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-011",
+      "tasks": [
+        {
+          "id": "maint-bus-011-1",
+          "type": "Wheel Alignment",
+          "status": "Pending",
+          "dueDate": "2025-11-12",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-011-2",
+          "type": "Oil Change",
+          "status": "Completed",
+          "dueDate": "2025-11-10",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-012",
+      "tasks": [
+        {
+          "id": "maint-bus-012-1",
+          "type": "Transmission Check",
+          "status": "Pending",
+          "dueDate": "2025-11-22",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-013",
+      "tasks": [
+        {
+          "id": "maint-bus-013-1",
+          "type": "Brake Inspection",
+          "status": "Pending",
+          "dueDate": "2025-11-23",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-013-2",
+          "type": "Cleaning",
+          "status": "Overdue",
+          "dueDate": "2025-11-11",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-014",
+      "tasks": [
+        {
+          "id": "maint-bus-014-1",
+          "type": "Transmission Check",
+          "status": "Pending",
+          "dueDate": "2025-11-06",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-014-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-20",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-015",
+      "tasks": [
+        {
+          "id": "maint-bus-015-1",
+          "type": "Cooling System",
+          "status": "Scheduled",
+          "dueDate": "2025-11-22",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-016",
+      "tasks": [
+        {
+          "id": "maint-bus-016-1",
+          "type": "Cooling System",
+          "status": "Scheduled",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-016-2",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-017",
+      "tasks": [
+        {
+          "id": "maint-bus-017-1",
+          "type": "Battery Test",
+          "status": "Scheduled",
+          "dueDate": "2025-11-16",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-018",
+      "tasks": [
+        {
+          "id": "maint-bus-018-1",
+          "type": "Suspension Check",
+          "status": "Pending",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-018-2",
+          "type": "Oil Change",
+          "status": "Overdue",
+          "dueDate": "2025-11-17",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-019",
+      "tasks": [
+        {
+          "id": "maint-bus-019-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-13",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-019-2",
+          "type": "Suspension Check",
+          "status": "Pending",
+          "dueDate": "2025-11-20",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-020",
+      "tasks": [
+        {
+          "id": "maint-bus-020-1",
+          "type": "Brake Inspection",
+          "status": "Overdue",
+          "dueDate": "2025-11-24",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-020-2",
+          "type": "Cleaning",
+          "status": "Overdue",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-021",
+      "tasks": [
+        {
+          "id": "maint-bus-021-1",
+          "type": "Cooling System",
+          "status": "Scheduled",
+          "dueDate": "2025-11-24",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-022",
+      "tasks": [
+        {
+          "id": "maint-bus-022-1",
+          "type": "Suspension Check",
+          "status": "Pending",
+          "dueDate": "2025-11-19",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-022-2",
+          "type": "Wheel Alignment",
+          "status": "Completed",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-023",
+      "tasks": [
+        {
+          "id": "maint-bus-023-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-16",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-023-2",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-05",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-024",
+      "tasks": [
+        {
+          "id": "maint-bus-024-1",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-024-2",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-025",
+      "tasks": [
+        {
+          "id": "maint-bus-025-1",
+          "type": "Air Filter",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-025-2",
+          "type": "Transmission Check",
+          "status": "Pending",
+          "dueDate": "2025-11-23",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-026",
+      "tasks": [
+        {
+          "id": "maint-bus-026-1",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-026-2",
+          "type": "Transmission Check",
+          "status": "Completed",
+          "dueDate": "2025-11-18",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-027",
+      "tasks": [
+        {
+          "id": "maint-bus-027-1",
+          "type": "Air Filter",
+          "status": "Overdue",
+          "dueDate": "2025-11-12",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-027-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-08",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-028",
+      "tasks": [
+        {
+          "id": "maint-bus-028-1",
+          "type": "Oil Change",
+          "status": "Completed",
+          "dueDate": "2025-11-17",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-028-2",
+          "type": "Transmission Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-07",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-029",
+      "tasks": [
+        {
+          "id": "maint-bus-029-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-030",
+      "tasks": [
+        {
+          "id": "maint-bus-030-1",
+          "type": "Suspension Check",
+          "status": "Completed",
+          "dueDate": "2025-11-13",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-030-2",
+          "type": "Suspension Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-031",
+      "tasks": [
+        {
+          "id": "maint-bus-031-1",
+          "type": "Brake Inspection",
+          "status": "Completed",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-031-2",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-20",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-032",
+      "tasks": [
+        {
+          "id": "maint-bus-032-1",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-033",
+      "tasks": [
+        {
+          "id": "maint-bus-033-1",
+          "type": "Transmission Check",
+          "status": "Pending",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-034",
+      "tasks": [
+        {
+          "id": "maint-bus-034-1",
+          "type": "Cooling System",
+          "status": "Pending",
+          "dueDate": "2025-11-08",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-034-2",
+          "type": "Battery Test",
+          "status": "Pending",
+          "dueDate": "2025-11-07",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-035",
+      "tasks": [
+        {
+          "id": "maint-bus-035-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-16",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-035-2",
+          "type": "Transmission Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-17",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-036",
+      "tasks": [
+        {
+          "id": "maint-bus-036-1",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-036-2",
+          "type": "Air Filter",
+          "status": "Scheduled",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-037",
+      "tasks": [
+        {
+          "id": "maint-bus-037-1",
+          "type": "Oil Change",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-037-2",
+          "type": "Air Filter",
+          "status": "Overdue",
+          "dueDate": "2025-11-15",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-038",
+      "tasks": [
+        {
+          "id": "maint-bus-038-1",
+          "type": "Cleaning",
+          "status": "Pending",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-038-2",
+          "type": "Brake Inspection",
+          "status": "Overdue",
+          "dueDate": "2025-11-05",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-039",
+      "tasks": [
+        {
+          "id": "maint-bus-039-1",
+          "type": "Air Filter",
+          "status": "Overdue",
+          "dueDate": "2025-11-06",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-039-2",
+          "type": "Oil Change",
+          "status": "Overdue",
+          "dueDate": "2025-11-13",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-040",
+      "tasks": [
+        {
+          "id": "maint-bus-040-1",
+          "type": "Cleaning",
+          "status": "Overdue",
+          "dueDate": "2025-11-06",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-041",
+      "tasks": [
+        {
+          "id": "maint-bus-041-1",
+          "type": "Battery Test",
+          "status": "Overdue",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-042",
+      "tasks": [
+        {
+          "id": "maint-bus-042-1",
+          "type": "Transmission Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-07",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-042-2",
+          "type": "Suspension Check",
+          "status": "Pending",
+          "dueDate": "2025-11-23",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-043",
+      "tasks": [
+        {
+          "id": "maint-bus-043-1",
+          "type": "Wheel Alignment",
+          "status": "Pending",
+          "dueDate": "2025-11-06",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-043-2",
+          "type": "Oil Change",
+          "status": "Pending",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-044",
+      "tasks": [
+        {
+          "id": "maint-bus-044-1",
+          "type": "Suspension Check",
+          "status": "Pending",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-044-2",
+          "type": "Wheel Alignment",
+          "status": "Completed",
+          "dueDate": "2025-11-05",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-045",
+      "tasks": [
+        {
+          "id": "maint-bus-045-1",
+          "type": "Cleaning",
+          "status": "Pending",
+          "dueDate": "2025-11-17",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-046",
+      "tasks": [
+        {
+          "id": "maint-bus-046-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-09",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-047",
+      "tasks": [
+        {
+          "id": "maint-bus-047-1",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-048",
+      "tasks": [
+        {
+          "id": "maint-bus-048-1",
+          "type": "Brake Inspection",
+          "status": "Scheduled",
+          "dueDate": "2025-11-07",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-049",
+      "tasks": [
+        {
+          "id": "maint-bus-049-1",
+          "type": "Oil Change",
+          "status": "Overdue",
+          "dueDate": "2025-11-08",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-050",
+      "tasks": [
+        {
+          "id": "maint-bus-050-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-050-2",
+          "type": "Suspension Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-12",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-051",
+      "tasks": [
+        {
+          "id": "maint-bus-051-1",
+          "type": "Brake Inspection",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-052",
+      "tasks": [
+        {
+          "id": "maint-bus-052-1",
+          "type": "Transmission Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-12",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-052-2",
+          "type": "Air Filter",
+          "status": "Scheduled",
+          "dueDate": "2025-11-11",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-053",
+      "tasks": [
+        {
+          "id": "maint-bus-053-1",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-05",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-054",
+      "tasks": [
+        {
+          "id": "maint-bus-054-1",
+          "type": "Wheel Alignment",
+          "status": "Overdue",
+          "dueDate": "2025-11-16",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-054-2",
+          "type": "Cleaning",
+          "status": "Pending",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-055",
+      "tasks": [
+        {
+          "id": "maint-bus-055-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-056",
+      "tasks": [
+        {
+          "id": "maint-bus-056-1",
+          "type": "Air Filter",
+          "status": "Scheduled",
+          "dueDate": "2025-11-21",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-056-2",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-08",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-057",
+      "tasks": [
+        {
+          "id": "maint-bus-057-1",
+          "type": "Suspension Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-057-2",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-058",
+      "tasks": [
+        {
+          "id": "maint-bus-058-1",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-059",
+      "tasks": [
+        {
+          "id": "maint-bus-059-1",
+          "type": "Battery Test",
+          "status": "Overdue",
+          "dueDate": "2025-11-07",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-059-2",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-21",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-060",
+      "tasks": [
+        {
+          "id": "maint-bus-060-1",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-061",
+      "tasks": [
+        {
+          "id": "maint-bus-061-1",
+          "type": "Suspension Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-07",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-062",
+      "tasks": [
+        {
+          "id": "maint-bus-062-1",
+          "type": "Brake Inspection",
+          "status": "Completed",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-062-2",
+          "type": "Transmission Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-063",
+      "tasks": [
+        {
+          "id": "maint-bus-063-1",
+          "type": "Brake Inspection",
+          "status": "Completed",
+          "dueDate": "2025-11-24",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-064",
+      "tasks": [
+        {
+          "id": "maint-bus-064-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-064-2",
+          "type": "Battery Test",
+          "status": "Scheduled",
+          "dueDate": "2025-11-21",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-065",
+      "tasks": [
+        {
+          "id": "maint-bus-065-1",
+          "type": "Brake Inspection",
+          "status": "Scheduled",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-066",
+      "tasks": [
+        {
+          "id": "maint-bus-066-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-15",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-066-2",
+          "type": "Suspension Check",
+          "status": "Completed",
+          "dueDate": "2025-11-19",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-067",
+      "tasks": [
+        {
+          "id": "maint-bus-067-1",
+          "type": "Cooling System",
+          "status": "Overdue",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-067-2",
+          "type": "Cleaning",
+          "status": "Overdue",
+          "dueDate": "2025-11-17",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-068",
+      "tasks": [
+        {
+          "id": "maint-bus-068-1",
+          "type": "Wheel Alignment",
+          "status": "Overdue",
+          "dueDate": "2025-11-07",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-068-2",
+          "type": "Battery Test",
+          "status": "Scheduled",
+          "dueDate": "2025-11-24",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-069",
+      "tasks": [
+        {
+          "id": "maint-bus-069-1",
+          "type": "Oil Change",
+          "status": "Completed",
+          "dueDate": "2025-11-07",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-070",
+      "tasks": [
+        {
+          "id": "maint-bus-070-1",
+          "type": "Cooling System",
+          "status": "Overdue",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-071",
+      "tasks": [
+        {
+          "id": "maint-bus-071-1",
+          "type": "Air Filter",
+          "status": "Completed",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-072",
+      "tasks": [
+        {
+          "id": "maint-bus-072-1",
+          "type": "Transmission Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-22",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-072-2",
+          "type": "Cooling System",
+          "status": "Pending",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-073",
+      "tasks": [
+        {
+          "id": "maint-bus-073-1",
+          "type": "Oil Change",
+          "status": "Overdue",
+          "dueDate": "2025-11-10",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-074",
+      "tasks": [
+        {
+          "id": "maint-bus-074-1",
+          "type": "Suspension Check",
+          "status": "Completed",
+          "dueDate": "2025-11-11",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-074-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-17",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-075",
+      "tasks": [
+        {
+          "id": "maint-bus-075-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-075-2",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-13",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-076",
+      "tasks": [
+        {
+          "id": "maint-bus-076-1",
+          "type": "Transmission Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-19",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-076-2",
+          "type": "Brake Inspection",
+          "status": "Completed",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-077",
+      "tasks": [
+        {
+          "id": "maint-bus-077-1",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-15",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-078",
+      "tasks": [
+        {
+          "id": "maint-bus-078-1",
+          "type": "Wheel Alignment",
+          "status": "Overdue",
+          "dueDate": "2025-11-23",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-079",
+      "tasks": [
+        {
+          "id": "maint-bus-079-1",
+          "type": "Wheel Alignment",
+          "status": "Pending",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-079-2",
+          "type": "Air Filter",
+          "status": "Completed",
+          "dueDate": "2025-11-06",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-080",
+      "tasks": [
+        {
+          "id": "maint-bus-080-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-06",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-081",
+      "tasks": [
+        {
+          "id": "maint-bus-081-1",
+          "type": "Battery Test",
+          "status": "Pending",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-081-2",
+          "type": "Brake Inspection",
+          "status": "Scheduled",
+          "dueDate": "2025-11-16",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-082",
+      "tasks": [
+        {
+          "id": "maint-bus-082-1",
+          "type": "Air Filter",
+          "status": "Scheduled",
+          "dueDate": "2025-11-12",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-082-2",
+          "type": "Air Filter",
+          "status": "Completed",
+          "dueDate": "2025-11-24",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-083",
+      "tasks": [
+        {
+          "id": "maint-bus-083-1",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-05",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-083-2",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-22",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-084",
+      "tasks": [
+        {
+          "id": "maint-bus-084-1",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-18",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-084-2",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-05",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-085",
+      "tasks": [
+        {
+          "id": "maint-bus-085-1",
+          "type": "Transmission Check",
+          "status": "Overdue",
+          "dueDate": "2025-11-14",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-086",
+      "tasks": [
+        {
+          "id": "maint-bus-086-1",
+          "type": "Cooling System",
+          "status": "Scheduled",
+          "dueDate": "2025-11-09",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-086-2",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-23",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-087",
+      "tasks": [
+        {
+          "id": "maint-bus-087-1",
+          "type": "Cleaning",
+          "status": "Completed",
+          "dueDate": "2025-11-22",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-087-2",
+          "type": "Cooling System",
+          "status": "Pending",
+          "dueDate": "2025-11-22",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-088",
+      "tasks": [
+        {
+          "id": "maint-bus-088-1",
+          "type": "Air Filter",
+          "status": "Overdue",
+          "dueDate": "2025-11-14",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-089",
+      "tasks": [
+        {
+          "id": "maint-bus-089-1",
+          "type": "Battery Test",
+          "status": "Completed",
+          "dueDate": "2025-11-14",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-090",
+      "tasks": [
+        {
+          "id": "maint-bus-090-1",
+          "type": "Brake Inspection",
+          "status": "Pending",
+          "dueDate": "2025-11-09",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-090-2",
+          "type": "Transmission Check",
+          "status": "Pending",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-091",
+      "tasks": [
+        {
+          "id": "maint-bus-091-1",
+          "type": "Oil Change",
+          "status": "Completed",
+          "dueDate": "2025-11-05",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-092",
+      "tasks": [
+        {
+          "id": "maint-bus-092-1",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-21",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-092-2",
+          "type": "Cooling System",
+          "status": "Completed",
+          "dueDate": "2025-11-09",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-093",
+      "tasks": [
+        {
+          "id": "maint-bus-093-1",
+          "type": "Oil Change",
+          "status": "Overdue",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        },
+        {
+          "id": "maint-bus-093-2",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-094",
+      "tasks": [
+        {
+          "id": "maint-bus-094-1",
+          "type": "Wheel Alignment",
+          "status": "Scheduled",
+          "dueDate": "2025-11-10",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-094-2",
+          "type": "Air Filter",
+          "status": "Overdue",
+          "dueDate": "2025-11-14",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-095",
+      "tasks": [
+        {
+          "id": "maint-bus-095-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-096",
+      "tasks": [
+        {
+          "id": "maint-bus-096-1",
+          "type": "Oil Change",
+          "status": "Pending",
+          "dueDate": "2025-11-23",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-097",
+      "tasks": [
+        {
+          "id": "maint-bus-097-1",
+          "type": "Air Filter",
+          "status": "Pending",
+          "dueDate": "2025-11-09",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-098",
+      "tasks": [
+        {
+          "id": "maint-bus-098-1",
+          "type": "Oil Change",
+          "status": "Pending",
+          "dueDate": "2025-11-15",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-098-2",
+          "type": "Battery Test",
+          "status": "Pending",
+          "dueDate": "2025-11-18",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-099",
+      "tasks": [
+        {
+          "id": "maint-bus-099-1",
+          "type": "Cleaning",
+          "status": "Scheduled",
+          "dueDate": "2025-11-25",
+          "notes": "Check performance metrics"
+        }
+      ]
+    },
+    {
+      "vehicleId": "bus-100",
+      "tasks": [
+        {
+          "id": "maint-bus-100-1",
+          "type": "Transmission Check",
+          "status": "Scheduled",
+          "dueDate": "2025-11-08",
+          "notes": ""
+        },
+        {
+          "id": "maint-bus-100-2",
+          "type": "Oil Change",
+          "status": "Scheduled",
+          "dueDate": "2025-11-10",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Company Profile - authenticated users can read and write
+    match /companyProfile/{profileId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+    }
+
+    // All other collections - temporary open access (expires 2025-12-08)
+    // TODO: Replace with proper security rules before expiration
+    match /{document=**} {
+      allow read, write: if request.time < timestamp.date(2025, 12, 8);
+    }
+  }
+}
